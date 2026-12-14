@@ -177,7 +177,7 @@ def portrait_svg():
             continue
         y = y0 + r * lh
         begin, dur = 0.3 + r * 0.045, 0.55
-        text = esc(line).replace(" ", " ")
+        text = esc(line).replace(" ", "\u00a0")
         out.append(
             f'<clipPath id="c{r}"><rect x="{x0:.1f}" y="{y - lh:.1f}" width="0" height="{lh + 1}">'
             f'<animate attributeName="width" from="0" to="{grid_w:.1f}" begin="{begin:.2f}s" dur="{dur}s" fill="freeze"/></rect></clipPath>'
