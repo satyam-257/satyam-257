@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="277" height="210" viewBox="0 0 277 210" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<defs><style>.fin{opacity:0;animation:fin .7s ease-out forwards}@keyframes fin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}</style><radialGradient id="pGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#58d5e8" stop-opacity="0.20"/><stop offset="1" stop-color="#58d5e8" stop-opacity="0"/></radialGradient><linearGradient id="pSheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="pClip"><rect x="0.5" y="0.5" width="276" height="209" rx="10"/></clipPath>
+<radialGradient id="vig" cx="0.5" cy="0.42" r="0.78"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.20"/></radialGradient>
+<linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39d353"/><stop offset="0.5" stop-color="#58d5e8"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+<linearGradient id="cardSheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="cardClip"><rect x="0.5" y="0.5" width="276" height="209" rx="10"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="276" height="209" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 32 V10.5 a10 10 0 0 1 10 -10 H266.5 a10 10 0 0 1 10 10 V32 Z" fill="#161b22"/>
+<line x1="0.5" y1="32" x2="276.5" y2="32" stroke="#30363d"/>
+<circle cx="18" cy="16" r="5.5" fill="#ff5f56"/><circle cx="36" cy="16" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="16" r="5.5" fill="#27c93f"/>
+<text x="138.5" y="20.5" fill="#8b949e" font-size="12" text-anchor="middle">trackx.sh</text>
+
+<g class="fin">
+  <circle cx="37" cy="60" r="21" fill="url(#pGlow)"/>
+  <rect x="26" y="49" width="21" height="16" rx="4" fill="none" stroke="#58d5e8" stroke-width="2"/><rect x="30" y="53" width="13" height="6" rx="1.5" fill="#58d5e8" opacity="0.55"/><circle cx="31.5" cy="69" r="2.6" fill="#58d5e8"/><circle cx="41.5" cy="69" r="2.6" fill="#58d5e8"/><line x1="26" y1="73" x2="47" y2="73" stroke="#58d5e8" stroke-width="2" stroke-linecap="round"/>
+  <text x="58" y="58" font-size="16.5" font-weight="800" fill="#c9d1d9">TrackX</text>
+  <text x="58" y="76" font-size="9.5" fill="#8b949e">rail-collector.vercel.app</text>
+  <line x1="24" y1="88" x2="253" y2="88" stroke="#30363d" stroke-opacity="0.7"/>
+  <text x="24" y="104" font-size="11.5" fill="#c9d1d9">Dynamic train ETA prediction for</text><text x="24" y="120" font-size="11.5" fill="#c9d1d9">Indian Railways. XGBoost on</text><text x="24" y="136" font-size="11.5" fill="#c9d1d9">leakage-free delay features,</text><text x="24" y="152" font-size="11.5" fill="#c9d1d9">FastAPI inference and a React</text><text x="24" y="168" font-size="11.5" fill="#c9d1d9">network dashboard, ~42% lower MAE.</text>
+  <rect x="24" y="178" width="92" height="18" rx="9" fill="#161b22" stroke="#30363d"/>
+  <circle cx="36" cy="187" r="3" fill="#58d5e8"><animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/></circle>
+  <text x="44" y="190.5" font-size="10" fill="#c9d1d9">Live site</text>
+  <text x="104" y="190.5" font-size="10" fill="#58d5e8">↗</text>
+</g>
+<g clip-path="url(#pClip)"><g transform="rotate(18 138 105)"><rect x="-240" y="-40" width="110" height="290" fill="url(#pSheen)"><animate attributeName="x" values="-240;560;560" keyTimes="0;0.26;1" dur="8s" repeatCount="indefinite"/></rect></g></g>
+<g clip-path="url(#cardClip)"><rect x="0" y="32" width="277" height="2" fill="url(#accentBar)" opacity="0.55"/><rect x="0" y="0" width="277" height="70" fill="url(#cardSheen)"/><rect x="0" y="0" width="277" height="210" fill="url(#vig)"/></g>
+<rect x="1" y="1" width="275" height="208" rx="9" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+</svg>
