@@ -101,7 +101,12 @@ def fetch_contributions_html(s):
 
 
 def compute_levels(days):
-    """GitHub-style intensity levels 0-4 from the year's nonzero counts."""
+    """GitHub-style intensity levels 0-4 from the year's nonzero counts.
+
+    Special case: days with exactly 1 contribution are rendered at level 0
+    (invisible/background), since a single contribution may not represent
+    meaningful activity. Visible green starts at 2 contributions.
+    """
     nonzero = sorted(d["count"] for d in days if d["count"] > 0)
     if not nonzero:
         return
@@ -110,7 +115,7 @@ def compute_levels(days):
     q1, q2, q3 = pct(0.25), pct(0.50), pct(0.75)
     for d in days:
         c = d["count"]
-        d["level"] = (0 if c == 0 else
+        d["level"] = (0 if c <= 1 else
                       1 if c <= q1 else
                       2 if c <= q2 else
                       3 if c <= q3 else 4)
