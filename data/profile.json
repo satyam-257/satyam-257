@@ -7,14 +7,13 @@
   "following": 9,
   "stars": 2,
   "languages": {
-    "Jupyter Notebook": 5342740,
-    "Python": 2725448,
-    "TypeScript": 1559028,
-    "JavaScript": 125137,
-    "CSS": 63098,
-    "HTML": 62068,
+    "Jupyter Notebook": 5057922,
+    "Python": 2612638,
+    "TypeScript": 1109682,
+    "HTML": 58994,
+    "CSS": 47495,
+    "JavaScript": 18674,
     "R": 13002,
-    "PLpgSQL": 1693,
     "Batchfile": 740,
     "C++": 464
   }
