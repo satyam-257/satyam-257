@@ -1,4 +1,4 @@
-"""Render Satyam Kumar's profile SVGs from data/*.json.
+"""Render a student's GitHub profile SVGs from data/*.json.
 
 Run: python3 scripts/render_profile.py
 The portrait step reads work/source-prepped.png (made by prep_portrait.py).
@@ -69,16 +69,16 @@ def window(width, height, title, body, extra_defs="", finish=True):
 
 
 # ---------------------------------------------------------------- header
-NAME = "Satyam Kumar"
-PROMPT_USER = "satyam"
+NAME = "Student Developer"
+PROMPT_USER = "student"
 PROMPT_HOST = "github"
 ROLES = [
-    "ML Engineer & Data Science Student",
-    "Building TrackX and ExperimentPilot",
-    "Leakage-Aware ML Pipelines",
-    "Full-Stack AI Applications",
+    "B.Tech CSE (Data Science) Student",
+    "Building projects in public",
+    "Learning and contributing open source",
+    "Exploring ML and AI",
 ]
-TAGLINE = "Kolkata, IN · Machine Learning and AI Engineering"
+TAGLINE = "Kolkata, India · B.Tech Student · Class of 2028"
 
 
 def header_svg():
@@ -222,19 +222,16 @@ def _uptime(created_iso):
 
 def _info_rows(prof, gh, st, langs):
     return [
-        ("Role", "B.Tech CSE (Data Science) @ NSEC"),
-        ("Now", "Leakage-aware ML pipelines"),
-        ("Focus", "Tabular ML · ETA models · MLOps"),
-        ("Uptime", f"{_uptime(prof['created_at'])} on GitHub"
-         if prof.get("created_at") else "-"),
+        ("Role", "B.Tech CSE (Data Science) Student"),
+        ("Now", "Learning & building projects"),
+        ("Focus", "Python, JavaScript, ML fundamentals"),
+        ("Uptime", "{0} on GitHub".format(_uptime(prof["created_at"])) if prof.get("created_at") else "-"),
         ("Langs", " · ".join(list(langs)[:3]) or "-"),
-        ("ML", "XGBoost · scikit-learn · PyTorch"),
-        ("Web", "React · TypeScript · FastAPI"),
-        ("Data", "Pandas · NumPy · SQL"),
-        ("Projects", "TrackX · ExperimentPilot · Traverly"),
-        ("Solved", "150+ LeetCode · 100+ CodeChef"),
-        ("Repos", f"{prof.get('public_repos', '-')} public · {prof.get('stars', '-')} stars"),
-        ("Streak", f"{st.get('current_streak', 0)}d current · {st.get('longest_streak', 0)}d best"),
+        ("Education", "B.Tech CSE (Data Science)"),
+        ("GitHub", "{0} repos · {1} ★".format(prof.get("public_repos", "-"), prof.get("stars", "-"))),
+        ("Contributions", "{0:,} in the last year".format(st.get("total", 0))),
+        ("Activities", "{0} active days".format(st.get("active_days", 0))),
+        ("Solved", "{0}d streak · {1}d best".format(st.get("current_streak", 0), st.get("longest_streak", 0))),
     ]
 
 
